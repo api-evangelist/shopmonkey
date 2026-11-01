@@ -1,4 +1,4 @@
-# Shopmonkey (shopmonkey)
+# Shopmonkey
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,228 +64,134 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Shopmonkey is a cloud-based shop management platform for auto repair, tire, and powersports shops, covering estimates, work orders, customer communication, parts/inventory, scheduling, invoicing, and payments. Shopmonkey publishes a documented public API at developer.shopmonkey.io / shopmonkey.dev (base `https://api.shopmonkey.cloud/v3`). Despite being commonly assumed to be GraphQL, the confirmed public API is REST/JSON (v3), authenticated with a Bearer API key, covering 50+ resources - Work Orders, Customers, Vehicles, Parts/Inventory, Invoices/Payments, Appointments, Employees (Users), Locations, and Webhooks. No GraphQL endpoint, schema, or query/mutation language is documented anywhere on Shopmonkey's developer site. Enterprise accounts can also run the open-source Enterprise Data Streaming (EDS) server for near-real-time change data capture into a customer-controlled destination.
+Shopmonkey is a cloud-based shop management platform for auto repair, tire, and powersports shops, covering estimates, work orders, customer communication, parts/inventory, scheduling, invoicing, and payments. Shopmonkey publishes a documented public API at developer.shopmonkey.io / shopmonkey.dev (base https://api.shopmonkey.cloud/v3). Despite being commonly assumed to be GraphQL, the confirmed public API is REST/JSON (v3), authenticated with a Bearer API key, covering 50+ resources - Work Orders, Customers, Vehicles, Parts/Inventory, Invoices/Payments, Appointments, Employees (Users), Locations, and Webhooks. No GraphQL endpoint, schema, or query/mutation language is documented anywhere on Shopmonkey's developer site. Enterprise accounts can also run the open-source Enterprise Data Streaming (EDS) server for near-real-time change data capture into a customer-controlled destination.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/shopmonkey/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/shopmonkey/refs/heads/main/apis.yml)
+**Areas:** Auto Repair · Shop Management · Field Service · REST · Not GraphQL
 
-> **Note on GraphQL:** this entry was originally scoped assuming Shopmonkey exposes a documented GraphQL API. Direct research (see `review.yml`) found that assumption to be false - Shopmonkey's developer docs explicitly state the API "is based on the REST standard." This repo therefore uses `openapi/` artifacts against the confirmed REST v3 surface, not `graphql/`.
+## Shopmonkey on APIs.io
 
-## Tags
+Everything profiled for Shopmonkey is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/shopmonkey/](https://apis.io/providers/shopmonkey/)** — or go straight to one of the APIs or properties below.
 
-- Auto Repair
-- Shop Management
-- Field Service
-- REST
-- Not GraphQL
+### APIs (9)
 
-## Timestamps
+- [Shopmonkey Appointments API](https://apis.io/apis/shopmonkey/shopmonkey-appointments-api/) — Schedule, search, confirm, cancel, and update appointments.
+- [Shopmonkey Customers API](https://apis.io/apis/shopmonkey/shopmonkey-customers-api/) — Create, update, search, and manage customer records, emails, and phone numbers.
+- [Shopmonkey Employees API](https://apis.io/apis/shopmonkey/shopmonkey-employees-api/) — Manage Shopmonkey users (employees), roles, and the authenticated user's own profile.
+- [Shopmonkey Inventory & Parts API](https://apis.io/apis/shopmonkey/shopmonkey-inventory-parts-api/) — Search the parts catalog, find compatible parts, and manage line-item assignments of parts/tires/labor.
+- [Shopmonkey Invoices & Payments API](https://apis.io/apis/shopmonkey/shopmonkey-invoices-payments-api/) — Shared (customer-facing) invoices/PDFs on an order, and manual payment and refund entries.
+- [Shopmonkey Locations API](https://apis.io/apis/shopmonkey/shopmonkey-locations-api/) — Manage shop location details for a multi-location company.
+- [Shopmonkey Vehicles API](https://apis.io/apis/shopmonkey/shopmonkey-vehicles-api/) — Create, update, and look up vehicles, VIN/plate validation, year/make/model data, mileage, and tire-pressure logs.
+- [Shopmonkey Webhooks API](https://apis.io/apis/shopmonkey/shopmonkey-webhooks-api/) — Register and manage webhook subscriptions for Shopmonkey events.
+- [Shopmonkey Work Orders API](https://apis.io/apis/shopmonkey/shopmonkey-work-orders-api/) — Create and manage repair orders, order line items (services, parts, labor, fees, tires, subcontracts), authorizations, files, and PDFs.
 
-- **Created:** 2026-07-04
-- **Modified:** 2026-07-04
+### Published properties
 
-## APIs
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-### Shopmonkey Work Orders API
+#### Agentic access (1)
 
-Create, update, search, and move work orders through shop workflow stages; manage order-level services, parts, labor, fees, tires, subcontracts, authorizations, files, and PDFs. Confirmed against shopmonkey.dev/resources/order.
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- **Human URL:** [https://shopmonkey.dev/resources/order](https://shopmonkey.dev/resources/order)
-- **Base URL:** `https://api.shopmonkey.cloud/v3`
+- [Shopmonkey Agentic Access](https://apis.io/agentic-access/shopmonkey/shopmonkey-agentic-access/)
 
-#### Tags
+#### Collections (10)
 
-- Work Orders
-- Orders
-- Service
+Postman and Open Collection request collections.
 
-#### Properties
+- [Shopmonkey API](https://apis.io/collections/shopmonkey/open-shopmonkey/)
+- [Shopmonkey Appointments API](https://apis.io/collections/shopmonkey/open-shopmonkey-appointments-api/)
+- [Shopmonkey Appointments Customers API](https://apis.io/collections/shopmonkey/open-shopmonkey-customers-api/)
+- [Shopmonkey Appointments Employees API](https://apis.io/collections/shopmonkey/open-shopmonkey-employees-api/)
+- [Shopmonkey Appointments Inventory & Parts API](https://apis.io/collections/shopmonkey/open-shopmonkey-inventory-parts-api/)
+- [Shopmonkey Appointments Invoices & Payments API](https://apis.io/collections/shopmonkey/open-shopmonkey-invoices-payments-api/)
+- [Shopmonkey Appointments Locations API](https://apis.io/collections/shopmonkey/open-shopmonkey-locations-api/)
+- [Shopmonkey Appointments Vehicles API](https://apis.io/collections/shopmonkey/open-shopmonkey-vehicles-api/)
+- [Shopmonkey Appointments Webhooks API](https://apis.io/collections/shopmonkey/open-shopmonkey-webhooks-api/)
+- [Shopmonkey Appointments Work Orders API](https://apis.io/collections/shopmonkey/open-shopmonkey-work-orders-api/)
 
-- [Documentation](https://shopmonkey.dev/overview)
-- [API Reference](https://shopmonkey.dev/resources/order)
-- [OpenAPI](openapi/shopmonkey-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/shopmonkey.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/shopmonkey.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Security (2)
 
-### Shopmonkey Customers API
+Authentication, trust centre, and vulnerability disclosure.
 
-Create, update, soft-delete, and search customer records; manage a customer's emails and phone numbers; list a customer's vehicles, orders, and deferred services. Confirmed against shopmonkey.dev/resources/customer.
+- [Shopmonkey Authentication](https://apis.io/security/shopmonkey/shopmonkey-authentication/)
+- [Shopmonkey Domain Security](https://apis.io/security/shopmonkey/shopmonkey-domain-security/)
 
-- **Human URL:** [https://shopmonkey.dev/resources/customer](https://shopmonkey.dev/resources/customer)
-- **Base URL:** `https://api.shopmonkey.cloud/v3`
+#### Plans and pricing (1)
 
-#### Tags
+Published plans, tiers and prices.
 
-- Customers
-- CRM
+- [Shopmonkey Plans Pricing](https://apis.io/plans/shopmonkey/shopmonkey-plans-pricing/)
 
-#### Properties
+#### Rate limits (1)
 
-- [Documentation](https://shopmonkey.dev/overview)
-- [API Reference](https://shopmonkey.dev/resources/customer)
-- [OpenAPI](openapi/shopmonkey-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/shopmonkey.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/shopmonkey.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Published request limits.
 
-### Shopmonkey Vehicles API
+- [Shopmonkey Rate Limits](https://apis.io/rate-limits/shopmonkey/shopmonkey-rate-limits/)
 
-Create and update vehicles; validate VINs and license plates; look up year/make/model/submodel data; track mileage and tire-pressure logs, ownership history, and deferred services. Confirmed against shopmonkey.dev/resources/vehicle.
+#### FinOps (1)
 
-- **Human URL:** [https://shopmonkey.dev/resources/vehicle](https://shopmonkey.dev/resources/vehicle)
-- **Base URL:** `https://api.shopmonkey.cloud/v3`
+What the API costs to run, by operation.
 
-#### Tags
+- [Shopmonkey Finops](https://apis.io/finops/shopmonkey/shopmonkey-finops/)
 
-- Vehicles
-- VIN
-- Fitment
+## Where to find this API
 
-#### Properties
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Documentation](https://shopmonkey.dev/overview)
-- [API Reference](https://shopmonkey.dev/resources/vehicle)
-- [OpenAPI](openapi/shopmonkey-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/shopmonkey.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/shopmonkey.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Shopmonkey Inventory & Parts API
-
-List, search, and summarize parts inventory; find vehicle-compatible parts; manage bulk line-item assignments of parts, tires, and labor to order services. Confirmed against shopmonkey.dev/resources/part.
-
-- **Human URL:** [https://shopmonkey.dev/resources/part](https://shopmonkey.dev/resources/part)
-- **Base URL:** `https://api.shopmonkey.cloud/v3`
-
-#### Tags
-
-- Inventory
-- Parts
-- Tires
-
-#### Properties
-
-- [Documentation](https://shopmonkey.dev/overview)
-- [API Reference](https://shopmonkey.dev/resources/part)
-- [OpenAPI](openapi/shopmonkey-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/shopmonkey.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/shopmonkey.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Shopmonkey Invoices & Payments API
-
-Retrieve customer-shared order PDFs and signed invoices, search payments, and record or refund manual payments against an order. Confirmed against shopmonkey.dev/resources/payment and the order_shared endpoints surfaced under shopmonkey.dev/resources/order.
-
-- **Human URL:** [https://shopmonkey.dev/resources/payment](https://shopmonkey.dev/resources/payment)
-- **Base URL:** `https://api.shopmonkey.cloud/v3`
-
-#### Tags
-
-- Invoices
-- Payments
-- Refunds
-
-#### Properties
-
-- [Documentation](https://shopmonkey.dev/overview)
-- [API Reference](https://shopmonkey.dev/resources/payment)
-- [OpenAPI](openapi/shopmonkey-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/shopmonkey.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/shopmonkey.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Shopmonkey Appointments API
-
-Create, update, search, confirm, and cancel shop appointments, including recurring appointment modifications. Confirmed against shopmonkey.dev/resources/appointment.
-
-- **Human URL:** [https://shopmonkey.dev/resources/appointment](https://shopmonkey.dev/resources/appointment)
-- **Base URL:** `https://api.shopmonkey.cloud/v3`
-
-#### Tags
-
-- Appointments
-- Scheduling
-
-#### Properties
-
-- [Documentation](https://shopmonkey.dev/overview)
-- [API Reference](https://shopmonkey.dev/resources/appointment)
-- [OpenAPI](openapi/shopmonkey-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/shopmonkey.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/shopmonkey.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Shopmonkey Employees API
-
-List, create, and update Shopmonkey users (employees), assign roles, change passwords, and fetch the currently authenticated user. Confirmed against shopmonkey.dev/resources/user.
-
-- **Human URL:** [https://shopmonkey.dev/resources/user](https://shopmonkey.dev/resources/user)
-- **Base URL:** `https://api.shopmonkey.cloud/v3`
-
-#### Tags
-
-- Employees
-- Users
-- Roles
-
-#### Properties
-
-- [Documentation](https://shopmonkey.dev/overview)
-- [API Reference](https://shopmonkey.dev/resources/user)
-- [OpenAPI](openapi/shopmonkey-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/shopmonkey.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/shopmonkey.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Shopmonkey Locations API
-
-Update shop location data - address, contact details, timezone, and display preferences - for companies operating multiple locations. Only a PUT endpoint is explicitly documented; GET-by-id is modeled by convention. Confirmed against shopmonkey.dev/resources/location.
-
-- **Human URL:** [https://shopmonkey.dev/resources/location](https://shopmonkey.dev/resources/location)
-- **Base URL:** `https://api.shopmonkey.cloud/v3`
-
-#### Tags
-
-- Locations
-- Multi-Shop
-
-#### Properties
-
-- [Documentation](https://shopmonkey.dev/overview)
-- [API Reference](https://shopmonkey.dev/resources/location)
-- [OpenAPI](openapi/shopmonkey-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/shopmonkey.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/shopmonkey.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Shopmonkey Webhooks API
-
-Create, retrieve, update, and delete webhook subscriptions that push Shopmonkey events (scoped company-wide or per-location) to an external URL, with error-state tracking. Confirmed against shopmonkey.dev/resources/webhook.
-
-- **Human URL:** [https://shopmonkey.dev/resources/webhook](https://shopmonkey.dev/resources/webhook)
-- **Base URL:** `https://api.shopmonkey.cloud/v3`
-
-#### Tags
-
-- Webhooks
-- Events
-- Integrations
-
-#### Properties
-
-- [Documentation](https://shopmonkey.dev/overview)
-- [API Reference](https://shopmonkey.dev/resources/webhook)
-- [OpenAPI](openapi/shopmonkey-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/shopmonkey.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/shopmonkey.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [GitHub Organization](https://github.com/shopmonkeyus)
-- [LinkedIn](https://www.linkedin.com/company/shopmonkey)
 - [Website](https://www.shopmonkey.io/)
 - [Documentation](https://shopmonkey.dev/overview)
-- [Plans](plans/shopmonkey-plans-pricing.yml)
-- [Rate Limits](rate-limits/shopmonkey-rate-limits.yml)
-- [Fin Ops](finops/shopmonkey-finops.yml)
+- [Blog](https://www.shopmonkey.io/blog/)
+- [GitHub](https://github.com/shopmonkeyus)
 
-## Review
+## API Evangelist rating
 
-Does Shopmonkey expose a documented public WebSocket API? **No.** See [review.yml](review.yml) for the full findings, including why no `graphql/` or `asyncapi/` artifacts were created for this entry.
+**Kin Score 21.2** — emerging · rubric 0.24.0 · scored 2026-10-17
 
-## Maintainers
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 27.9 |
+| Contract governance | 0.0 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 7.9 |
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Agent readiness 19.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/shopmonkey/](https://apis.io/providers/shopmonkey/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Shopmonkey: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/shopmonkey/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
