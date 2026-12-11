@@ -66,7 +66,7 @@
 
 Shopmonkey is a cloud-based shop management platform for auto repair, tire, and powersports shops, covering estimates, work orders, customer communication, parts/inventory, scheduling, invoicing, and payments. Shopmonkey publishes a documented public API at developer.shopmonkey.io / shopmonkey.dev (base https://api.shopmonkey.cloud/v3). Despite being commonly assumed to be GraphQL, the confirmed public API is REST/JSON (v3), authenticated with a Bearer API key, covering 50+ resources - Work Orders, Customers, Vehicles, Parts/Inventory, Invoices/Payments, Appointments, Employees (Users), Locations, and Webhooks. No GraphQL endpoint, schema, or query/mutation language is documented anywhere on Shopmonkey's developer site. Enterprise accounts can also run the open-source Enterprise Data Streaming (EDS) server for near-real-time change data capture into a customer-controlled destination.
 
-**Areas:** Auto Repair · Shop Management · Field Service · REST · Not GraphQL
+**Areas:** Auto Repair · Shop Management · Field Service Management · REST · Not GraphQL
 
 ## Shopmonkey on APIs.io
 
@@ -88,11 +88,46 @@ Everything profiled for Shopmonkey is published on APIs.io rather than in this r
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Shopmonkey Webhooks](https://apis.io/asyncapis/shopmonkey/shopmonkey-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Shopmonkey Agentic Access](https://apis.io/agentic-access/shopmonkey/shopmonkey-agentic-access/)
+
+#### JSON Schema (18)
+
+The data models the API reads and writes.
+
+- [Appointment](https://apis.io/schemas/shopmonkey/shopmonkey-appointment/)
+- [AppointmentInput](https://apis.io/schemas/shopmonkey/shopmonkey-appointment-input/)
+- [Customer](https://apis.io/schemas/shopmonkey/shopmonkey-customer/)
+- [CustomerInput](https://apis.io/schemas/shopmonkey/shopmonkey-customer-input/)
+- [Location](https://apis.io/schemas/shopmonkey/shopmonkey-location/)
+- [LocationInput](https://apis.io/schemas/shopmonkey/shopmonkey-location-input/)
+- [Order](https://apis.io/schemas/shopmonkey/shopmonkey-order/)
+- [OrderInput](https://apis.io/schemas/shopmonkey/shopmonkey-order-input/)
+- [Part](https://apis.io/schemas/shopmonkey/shopmonkey-part/)
+- [Payment](https://apis.io/schemas/shopmonkey/shopmonkey-payment/)
+- [PaymentInput](https://apis.io/schemas/shopmonkey/shopmonkey-payment-input/)
+- [SignedInvoice](https://apis.io/schemas/shopmonkey/shopmonkey-signed-invoice/)
+- [User](https://apis.io/schemas/shopmonkey/shopmonkey-user/)
+- [UserInput](https://apis.io/schemas/shopmonkey/shopmonkey-user-input/)
+- [Vehicle](https://apis.io/schemas/shopmonkey/shopmonkey-vehicle/)
+- [VehicleInput](https://apis.io/schemas/shopmonkey/shopmonkey-vehicle-input/)
+- [Webhook](https://apis.io/schemas/shopmonkey/shopmonkey-webhook/)
+- [WebhookInput](https://apis.io/schemas/shopmonkey/shopmonkey-webhook-input/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Shopmonkey Context](https://apis.io/jsonld/shopmonkey/shopmonkey-context/)
 
 #### Collections (10)
 
@@ -108,6 +143,12 @@ Postman and Open Collection request collections.
 - [Shopmonkey Appointments Vehicles API](https://apis.io/collections/shopmonkey/open-shopmonkey-vehicles-api/)
 - [Shopmonkey Appointments Webhooks API](https://apis.io/collections/shopmonkey/open-shopmonkey-webhooks-api/)
 - [Shopmonkey Appointments Work Orders API](https://apis.io/collections/shopmonkey/open-shopmonkey-work-orders-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Shopmonkey API Rules](https://apis.io/rules/shopmonkey/shopmonkey-rules/)
 
 #### Security (2)
 
@@ -140,23 +181,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.shopmonkey.io/)
 - [Documentation](https://shopmonkey.dev/overview)
+- [Getting started](https://shopmonkey.dev/quickstart)
+- [Pricing](https://www.shopmonkey.io/pricing)
+- [Support](https://www.shopmonkey.io/help)
 - [Blog](https://www.shopmonkey.io/blog/)
+- [Terms of service](https://www.shopmonkey.io/legal/terms-of-service)
+- [Privacy policy](https://www.shopmonkey.io/legal/privacy-policy)
 - [GitHub](https://github.com/shopmonkeyus)
 
 ## API Evangelist rating
 
-**Kin Score 21.2** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 23.2** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 27.9 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Discoverability | 73.2 |
+| Contract quality | 30.4 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 27.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -166,8 +212,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -179,8 +225,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/shopmonkey/](https://apis.io/providers/shopmonkey/).
 
